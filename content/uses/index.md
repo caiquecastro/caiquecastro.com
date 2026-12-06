@@ -146,5 +146,6 @@ On my personal Mac, I use [Zsh](https://www.zsh.org/) with [Oh My Zsh](https://o
 
 - OpenAI (Astra and Sol)
 - Claude (Fable and Opus)
+- Gemini
 - Kimi
 - GLM
