@@ -51,7 +51,10 @@ I use this Mac for experiments.
 
 - [iPad Air](https://www.apple.com/ipad-air/)
 - [iPhone 16 Pro](https://www.apple.com/iphone/)
-- I develop and test Android apps on a phone I believe is a [Samsung Galaxy S25 FE](https://shop.samsung.com/br/galaxy-s25-fe/p).
+- [Samsung Galaxy S25 FE](https://shop.samsung.com/br/galaxy-s25-fe/p) (SM-S731B/DS)
+- [Samsung Galaxy Tab A11+](https://shop.samsung.com/br/tab-a11-plus/p) (SM-X230)
+
+I use the Galaxy phone and tablet to develop and test Android apps.
 
 ### Keyboard and Mouse
 
