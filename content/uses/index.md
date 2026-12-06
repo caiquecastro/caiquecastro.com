@@ -31,7 +31,6 @@ My personal laptop, in use since late 2024.
 - 16.2-inch Liquid Retina XDR display (up to 120 Hz)
 - Thunderbolt 4
 - 140 W power adapter
-- [macOS 26](https://support.apple.com/en-us/122868)
 
 ### [14-inch MacBook Pro (2021)](https://support.apple.com/en-us/111902)
 
@@ -40,7 +39,6 @@ I use this Mac for experiments.
 - Apple M1 Pro with 16 GB of unified memory
 - 14.2-inch Liquid Retina XDR display (up to 120 Hz)
 - Thunderbolt 4
-- [macOS Ventura](https://www.apple.com/br/macos/ventura/)
 
 ## Shared Hardware
 
